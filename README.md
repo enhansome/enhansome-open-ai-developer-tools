@@ -54,7 +54,7 @@ No affiliate links. No sponsored slots. OSI-licensed only — source-available t
 
 Agents that read, write, and refactor code in your repo.
 
-### [aider](https://github.com/Aider-AI/aider) ⭐ 50,289 | 🐛 1,999 | 🌐 Python | 📅 2026-05-22
+### [aider](https://github.com/Aider-AI/aider) ⭐ 50,312 | 🐛 1,999 | 🌐 Python | 📅 2026-05-22
 
 `Python` · `Apache-2.0` · CLI · 🟡 active
 
@@ -64,7 +64,7 @@ AI pair programming in your terminal. Maps your whole repository, edits files di
 * **Backends:** 100+ models via LiteLLM — Claude, GPT, Gemini, plus local models through Ollama or any OpenAI-compatible endpoint
 * **Edge:** The repo map gives it whole-codebase context without dumping every file into the prompt. Auto-commits mean every AI edit is a revertable checkpoint. Editor-agnostic — works alongside VS Code, Neovim, Emacs, or nothing at all.
 
-### [OpenCode](https://github.com/sst/opencode) ⭐ 229,797 | 🐛 4,105 | 🌐 TypeScript | 📅 2026-11-28
+### [OpenCode](https://github.com/sst/opencode) ⭐ 230,005 | 🐛 4,129 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · TUI · 🟢 stable
 
@@ -74,7 +74,7 @@ Terminal-native coding agent with LSP integration — it loads the right languag
 * **Backends:** Anthropic, OpenAI, Google, local models; provider-agnostic by design
 * **Edge:** LSP-grounded suggestions cut hallucinated APIs. Client/server split means you can drive one session from multiple clients.
 
-### [Cline](https://github.com/cline/cline) ⭐ 71,970 | 🐛 1,824 | 🌐 TypeScript | 📅 2026-11-28
+### [Cline](https://github.com/cline/cline) ⭐ 71,989 | 🐛 1,833 | 🌐 TypeScript | 📅 2026-11-28
 
 `TypeScript` · `Apache-2.0` · VS Code extension · 🟢 stable
 
@@ -84,7 +84,7 @@ Autonomous coding agent inside VS Code. Plans, edits files, runs terminal comman
 * **Backends:** Anthropic, OpenAI, Google, AWS Bedrock, Azure, OpenRouter, Ollama, LM Studio
 * **Edge:** Human-in-the-loop by default — every file diff and shell command needs approval. Plan/Act mode separation stops the agent from bulldozing a codebase.
 
-### [Continue](https://github.com/continuedev/continue) ⭐ 36,587 | 🐛 858 | 🌐 TypeScript | 📅 2026-11-28
+### [Continue](https://github.com/continuedev/continue) ⭐ 36,592 | 🐛 857 | 🌐 TypeScript | 📅 2026-11-28
 
 `TypeScript` · `Apache-2.0` · VS Code + JetBrains · 🟢 stable
 
@@ -94,7 +94,7 @@ Build your own AI code assistant — autocomplete, chat, and edit, configured wi
 * **Backends:** Any — local (Ollama, llama.cpp) or hosted
 * **Edge:** Fully configurable context providers (docs, terminal, git diff, codebase). Tab-autocomplete works well with small local models, so you can run genuinely offline.
 
-### [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,503 | 🐛 1,255 | 🌐 TypeScript | 📅 2026-11-28
+### [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,561 | 🐛 1,264 | 🌐 TypeScript | 📅 2026-11-29
 
 `Python` · `MIT` · Web + headless · 🟢 stable
 
@@ -114,7 +114,7 @@ Local-first coding agent that plans changes, applies guarded edits, runs approve
 * **Backends:** Local Ollama, OpenAI-compatible endpoints, OpenRouter
 * **Edge:** Test execution fails closed without an approved offline Docker image instead of running project scripts on the host. It also bounds Git output, checks staged changes for recognizable secrets, and documents the remaining host-side isolation risks.
 
-### [SWE-agent](https://github.com/SWE-agent/SWE-agent) ⭐ 20,887 | 🐛 186 | 🌐 Python | 📅 2026-11-23
+### [SWE-agent](https://github.com/SWE-agent/SWE-agent) ⭐ 20,891 | 🐛 186 | 🌐 Python | 📅 2026-11-23
 
 `Python` · `MIT` · CLI · 🟡 active
 
@@ -123,7 +123,7 @@ Research-grade agent that turns a GitHub issue into a pull request.
 * **Replaces:** Devin, issue-to-PR bots
 * **Edge:** The agent-computer interface (ACI) is the point — carefully designed tools beat a bigger model. If you're building your own agent, read this codebase first.
 
-### [Goose](https://github.com/block/goose) ⭐ 57,099 | 🐛 556 | 🌐 Rust | 📅 2026-11-27
+### [Goose](https://github.com/block/goose) ⭐ 57,139 | 🐛 566 | 🌐 Rust | 📅 2026-11-27
 
 `Rust` · `Apache-2.0` · CLI + desktop · 🟢 stable
 
@@ -143,7 +143,7 @@ Coding agent that won't say done on a false claim — verification on disk, rece
 * **Replaces:** Cursor agent mode, Claude Code for teams that need a done-bar outside the model
 * **Backends:** OpenAI-compatible endpoints (Ollama, vLLM, etc.) or Anthropic
 
-### [BitFun](https://github.com/GCWing/BitFun) ⭐ 4,622 | 🐛 129 | 🌐 Rust | 📅 2026-11-28
+### [BitFun](https://github.com/GCWing/BitFun) ⭐ 4,638 | 🐛 130 | 🌐 Rust | 📅 2026-11-29
 
 `Rust + TypeScript` · `MIT` · Desktop + CLI · 🟡 active
 
@@ -153,7 +153,7 @@ Cross-platform coding and desktop agent that plans, edits, tests, and commits in
 * **Backends:** User-configured model providers; model-agnostic by design
 * **Edge:** A Rust runtime binds each conversation to task-specific Mini Apps while retaining filesystem, terminal, Git, browser, desktop, and remote-workspace execution. A self-hostable zero-knowledge relay supports cross-device session control without routing workspace data through a vendor cloud.
 
-### [Orkas](https://github.com/Orkas-AI/Orkas) ⭐ 8,136 | 🐛 23 | 🌐 JavaScript | 📅 2026-11-28
+### [Orkas](https://github.com/Orkas-AI/Orkas) ⭐ 8,141 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · Desktop · 🟡 active
 
@@ -163,7 +163,7 @@ Local-first desktop AI workforce where a Commander plans work and coordinates bu
 * **Backends:** Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax, Doubao, and compatible local model endpoints
 * **Edge:** Orkas runs the orchestration layer on the user's machine: conversations, files, agent configuration, and model keys stay local, while the Commander can dispatch Claude Code, Codex, OpenCode, OpenClaw, and Hermes as local subprocesses alongside built-in agents.
 
-### [MulmoTerminal](https://github.com/receptron/mulmoterminal) ⭐ 281 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-28
+### [MulmoTerminal](https://github.com/receptron/mulmoterminal) ⭐ 282 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · Browser / CLI · 🟢 active
 
@@ -173,7 +173,7 @@ Browser grid of live Claude Code and Codex sessions, one real PTY per cell, star
 * **Backends:** the `claude` and `codex` CLIs you already installed and pay for; Grok and Antigravity also supported
 * **Edge:** session state comes from the agent CLI's own hooks (`PreToolUse` / `Stop` / `Notification`), not from parsing scrollback, so "working" and "waiting on you" are different states rather than both being "output stopped". tmux backs the sessions, so they survive a server restart or a reboot; each cell can hold its own git worktree with commit, push and PR from the grid.
 
-### [ordewell](https://github.com/ordewell/ordewell) ⭐ 217 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-28
+### [ordewell](https://github.com/ordewell/ordewell) ⭐ 217 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-28
 
 `Rust` · `Apache-2.0` · CLI / TUI · 🟡 active
 
@@ -183,7 +183,7 @@ Plan-first CLI/TUI orchestrator that converts a single goal into an ordered, edi
 * **Backends:** Claude Code, Codex, OpenCode
 * **Edge:** Features a read-only planner that generates explicit step-by-step agent plans before execution, with per-task runner, model, and mode assignment.
 
-### [LoopTroop](https://github.com/looptroop-ai/LoopTroop) ⭐ 182 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28
+### [LoopTroop](https://github.com/looptroop-ai/LoopTroop) ⭐ 182 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · Desktop + CLI · 🟡 active
 
@@ -193,7 +193,7 @@ Local orchestrator that turns complex coding tickets into verified pull requests
 * **Backends:** Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter, and local models via OpenCode
 * **Edge:** LoopTroop runs an LLM council where distinct models draft and vote on task plans before implementation starts. Each task executes inside an isolated git worktree with bounded retry loops, so failed runs roll back without touching the primary checkout. Human approval gates pause execution before irreversible terminal commands or branch updates run.
 
-### [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) ⭐ 3,599 | 🐛 249 | 🌐 TypeScript | 📅 2026-11-28
+### [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) ⭐ 3,603 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · CLI + TUI · 🟠 experimental
 
@@ -203,7 +203,7 @@ Local-first coding and desktop agent that runs open-weight models on your machin
 * **Backends:** Bundled `llama.cpp` fork for local quantized models, plus any OpenAI-compatible endpoint, with presets for OpenRouter, LM Studio, and Ollama Cloud
 * **Edge:** Ships its own `llama.cpp` fork and manages the backend process itself, so a quantized local model stays usable across long multi-step runs without a separate server setup. The control loop and all state, including a five-layer memory store, stay on the machine, and 56 built-in tools cover browser, filesystem, git, and vision alongside external MCP servers. The README labels it a developer preview: APIs, commands, and config still move between releases.
 
-### [Kilo Code](https://github.com/Kilo-Org/kilocode) ⭐ 28,143 | 🐛 1,004 | 🌐 TypeScript | 📅 2026-11-28
+### [Kilo Code](https://github.com/Kilo-Org/kilocode) ⭐ 28,158 | 🐛 1,014 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Apache-2.0` · VS Code + JetBrains · 🟢 stable
 
@@ -229,7 +229,7 @@ Describe a project in natural language; it writes and iterates on the whole code
 
 * **Edge:** Best for greenfield scaffolding rather than surgical edits on an existing repo.
 
-### [Orbi](https://github.com/orbi-build/orbi) ⭐ 263 | 🐛 52 | 🌐 Python | 📅 2026-11-28
+### [Orbi](https://github.com/orbi-build/orbi) ⭐ 263 | 🐛 41 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `AGPL-3.0` · Self-hosted runner + GitHub · 🟢 stable
 
@@ -269,7 +269,7 @@ Command-line orchestrator for coding agents, repeatable workflows, and receipt-b
 * **Backends:** Drives Pi and Codex subagents through per-subagent aliases
 * **Edge:** `task start` freezes the protected target SHA and creates a dedicated branch/worktree per task; a merge queue then owns risk-based review — low risk merges with no semantic reviewer,
 
-### [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) ⭐ 9 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-27
+### [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) ⭐ 10 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-27
 
 `JavaScript + TypeScript` · `AGPL-3.0` · Self-hosted server + CLI · 🟡 active
 
@@ -279,7 +279,7 @@ Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores e
 * **Backends:** Local GGUF models via a managed llama.cpp runtime, Anthropic, OpenAI, OpenRouter, MiniMax
 * **Edge:** Scores and pass/fail gates can come from a separate typed-answer model rather than parsed prose, so merge gates don't depend on LLM formatting. Runs fully offline, reads the repo's `AGENTS.md`/`CLAUDE.md`, and works with self-hosted Forgejo and Gitea, not only GitHub.
 
-### [workkit](https://github.com/ITW-Creative-Works/workkit) ⭐ 4 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-28
+### [workkit](https://github.com/ITW-Creative-Works/workkit) ⭐ 4 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-29
 
 `JavaScript + Shell` · `FSL-1.1-MIT` (source-available, not OSI) · Claude Code plugin + CLI · 🟡 active
 
@@ -289,7 +289,7 @@ Claude Code plugin that runs GitHub Issues as the work pipeline: each issue move
 * **Backends:** Claude Code (Anthropic)
 * **Edge:** The chat acts as a manager that dispatches worker subagents for code and tests plus a verifier that reviews both without seeing how they were made. Hooks block a code commit until the full test suite has passed on exactly what is being committed, and finished work waits uncommitted for the human to try it.
 
-### [Sqwakie](https://github.com/alexcarney460-hue/walkie) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-26
+### [Sqwakie](https://github.com/alexcarney460-hue/walkie) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `FSL-1.1-ALv2` (source-available, not OSI; converts to `Apache-2.0`) · Background daemon + CLI + MCP + web dashboard · 🟠 experimental
 
@@ -309,7 +309,7 @@ Open-source agentic workspace on the VS Code core that puts agent chats, code, G
 * **Backends:** Claude Code and Codex agent CLIs over the Agent Client Protocol (ACP), plus local models through Ollama and tools through MCP
 * **Edge:** Agent edits land as hunk-level diffs you keep or revert, with Git checkpoints and worktrees so parallel agents don't collide. Because it runs on the real VS Code core, existing extensions, themes, keybindings and debuggers keep working.
 
-### [Sno Station](https://github.com/sno-ai/sno-station) ⭐ 1,028 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28
+### [Sno Station](https://github.com/sno-ai/sno-station) ⭐ 1,028 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Apache-2.0` · CLI + skills added to the agents you already run (no daemon) · 🟡 active
 
@@ -319,7 +319,7 @@ Turns Codex, Claude Code, Cursor, Hermes Agent and OpenClaw into one squad on yo
 * **Backends:** Codex, Claude Code, Cursor, Hermes Agent, OpenClaw
 * **Edge:** When one agent hits a rate limit mid-task, another agent picks the task up from the same memory, so nothing is pasted. A review request always goes to a different agent than the author, so the reviewer has no habit of agreeing with it. A nightly pass consolidates memory across all sessions and proposes edits to the agents' own skills, which you approve or reject in the morning.
 
-### [DevIntern](https://github.com/getdevintern/devintern) ⭐ 6 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28
+### [DevIntern](https://github.com/getdevintern/devintern) ⭐ 6 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `FSL-1.1-ALv2 (source-available)` · CLI daemon (self-hosted worker) · 🟢 stable
 
@@ -335,7 +335,7 @@ One self-hosted worker that routes tracker tickets across many repositories and 
 
 Prompt in, deployed full-stack app out.
 
-### [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,147 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21
+### [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,155 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21
 
 `TypeScript` · `MIT` · 🟢 stable
 
@@ -345,7 +345,7 @@ Official open-source fork of Bolt.new. Prompt, run, edit, and deploy full-stack 
 * **Backends:** OpenAI, Anthropic, Google, Groq, Mistral, DeepSeek, xAI, Ollama, LM Studio, OpenRouter, any OpenAI-compatible endpoint
 * **Edge:** Self-hostable with zero telemetry. Multi-provider switching mid-project means you can start on a cheap model and escalate only where it matters.
 
-### [Open Design](https://github.com/nexu-io/open-design) ⭐ 110,014 | 🐛 1,497 | 🌐 TypeScript | 📅 2026-11-28
+### [Open Design](https://github.com/nexu-io/open-design) ⭐ 110,204 | 🐛 1,491 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Apache-2.0` · Desktop + web · 🟠 experimental
 
@@ -364,7 +364,7 @@ Describe a UI, watch it render live, convert it to React/Svelte/Vue.
 * **Replaces:** v0.dev
 * **Edge:** Live iteration loop — describe the change, see it immediately. Works with local models via Ollama.
 
-### [Dyad](https://github.com/dyad-sh/dyad) ⭐ 22,473 | 🐛 379 | 🌐 TypeScript | 📅 2026-11-24
+### [Dyad](https://github.com/dyad-sh/dyad) ⭐ 22,486 | 🐛 379 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Apache-2.0` · Desktop · 🟢 stable
 
@@ -379,7 +379,7 @@ Local, open-source AI app builder. Runs on your machine, bring your own API keys
 
 Long-running agents with memory, goals, and self-direction.
 
-### [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,374 | 🐛 9,449 | 🌐 TypeScript | 📅 2026-11-28
+### [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,441 | 🐛 9,515 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · 🟡 active
 
@@ -389,7 +389,7 @@ Self-hosted personal AI assistant that runs on any OS and reaches you on any pla
 * **Backends:** Any OpenAI-compatible API, Ollama, LocalAI
 * **Edge:** Gateways into Telegram, Discord, Slack, WhatsApp, Signal, email, and CLI, so the agent reaches you where you already are — and can proactively message *you*. Large skill/plugin ecosystem. **Security note:** it holds credentials for your messaging accounts and runs autonomously; sandbox it and read the permission model before pointing it at anything sensitive.
 
-### [Hivekeep](https://github.com/MarlBurroW/hivekeep) ⭐ 83 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-28
+### [Hivekeep](https://github.com/MarlBurroW/hivekeep) ⭐ 84 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · 🟡 active
 
@@ -399,7 +399,7 @@ Self-hosted platform to run a *team* of specialized AI agents that collaborate, 
 * **Backends:** Any OpenAI-compatible API, Ollama
 * **Edge:** Multiple agents delegate to each other and share memory across months; a built-in web UI plus Telegram, Slack, Discord, and Matrix channels. Ships as a single container (Bun + SQLite), so the whole platform runs on modest hardware.
 
-### [Tale](https://github.com/tale-project/tale) ⭐ 49 | 🐛 171 | 🌐 TypeScript | 📅 2026-11-28
+### [Tale](https://github.com/tale-project/tale) ⭐ 49 | 🐛 168 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · Web app · 🟡 active
 
@@ -409,7 +409,7 @@ Self-hostable project workspace for people and AI agents to delegate tasks and r
 * **Backends:** Supported coding runtimes including Claude Code, Codex, and OpenCode, with separately configured compatible provider credentials
 * **Edge:** Each project agent reuses a persistent sandbox workspace across tasks, while task attachments and collected deliverables stay attached to the work. Task context and acceptance criteria guide execution, and completed work goes to a designated reviewer.
 
-### [Hermes Agent](https://github.com/NousResearch/hermes-agent) ⭐ 266,753 | 🐛 54,807 | 🌐 Python | 📅 2026-11-28
+### [Hermes Agent](https://github.com/NousResearch/hermes-agent) ⭐ 267,007 | 🐛 54,599 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟡 active
 
@@ -418,7 +418,7 @@ Nous Research's self-improving agent — persistent memory, reusable skills, cro
 * **Replaces:** OpenAI Operator, Claude Desktop
 * **Edge:** Closed learning loop: it creates skills from experience, refines them in use, and persists memory and session history in SQLite across restarts. Runs on a cheap VPS or serverless with no idle cost.
 
-### [DeerFlow](https://github.com/bytedance/deer-flow) ⭐ 85,901 | 🐛 984 | 🌐 Python | 📅 2026-11-28
+### [DeerFlow](https://github.com/bytedance/deer-flow) ⭐ 85,954 | 🐛 987 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟡 active
 
@@ -434,7 +434,7 @@ Autonomous agent with AGI-inspired cognitive subsystems — goals, working/episo
 
 * **Edge:** Ollama-first with cloud fallback and a low-VRAM mode, so it genuinely runs on your own hardware. Memory decay and consolidation plus a watchdog/hot-reload supervisor make 24/7 operation realistic rather than aspirational.
 
-### [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,205 | 🐛 790 | 🌐 Python | 📅 2026-11-28
+### [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,228 | 🐛 796 | 🌐 Python | 📅 2026-11-29
 
 `Python + TypeScript` · MIT (classic agent) / Polyform Shield (platform) · 🟢 stable
 
@@ -442,7 +442,7 @@ The project that started the autonomous-agent wave, now a low-code platform for 
 
 * **Edge:** Visual block-based builder plus a library of pre-built agents. Note the license split — the classic agent is MIT, the newer platform is source-available, not OSI.
 
-### [Letta](https://github.com/letta-ai/letta) ⭐ 25,575 | 🐛 1 | 📅 2026-10-18 (formerly MemGPT)
+### [Letta](https://github.com/letta-ai/letta) ⭐ 25,587 | 🐛 1 | 📅 2026-10-18 (formerly MemGPT)
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -451,7 +451,7 @@ Stateful agents with real long-term memory — the agent manages its own context
 * **Replaces:** OpenAI Assistants API
 * **Edge:** Memory is a first-class primitive backed by a database, not a vector-search bolt-on. Agents persist across sessions and are portable between models.
 
-### [Mem0](https://github.com/mem0ai/mem0) ⭐ 69,589 | 🐛 1,027 | 🌐 Python | 📅 2026-11-27
+### [Mem0](https://github.com/mem0ai/mem0) ⭐ 69,633 | 🐛 1,031 | 🌐 Python | 📅 2026-11-27
 
 `Python + TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -475,7 +475,15 @@ Hosted memory reached over MCP: one key gives Claude Code, Cursor, VS Code and C
 
 * **Edge:** Recall ranking moves with outcomes, not similarity alone. A memory that helped is promoted, one that misled is demoted, so ranking is a function of consequences.
 
-### [Khoj](https://github.com/khoj-ai/khoj) ⭐ 38,273 | 🐛 180 | 🌐 Python | 📅 2026-08-02
+### [cloud-alter-ego](https://github.com/SebastiaanBoon/cloud-alter-ego) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-11-19
+
+`Python` · `MIT` · Git template + hooks for Claude Code and Codex · 🟠 experimental
+
+A private Git repo that serves as shared memory for Claude Code and Codex. Hooks load your working rules at session start, journal every question and answer per client or project, and push to Git.
+
+* **Edge:** The memory is plain files in a repo you own, so it follows you across machines and accounts. For ChatGPT, Claude, Gemini and any AI chat with MCP there is a separate hosted connector, [Alter Ego](https://cloudalterego.cafeboon.com), which can read the same repo.
+
+### [Khoj](https://github.com/khoj-ai/khoj) ⭐ 38,286 | 🐛 180 | 🌐 Python | 📅 2026-08-02
 
 `Python` · `AGPL-3.0` · 🟢 stable
 
@@ -484,7 +492,7 @@ Self-hosted personal AI that searches your notes, documents, and the web; reacha
 * **Replaces:** ChatGPT with memory, Notion AI
 * **Edge:** Indexes *your* corpus locally. Runs fully offline with local models.
 
-### [5dive](https://github.com/5dive-ai/5dive) ⭐ 137 | 🐛 3 | 🌐 Shell | 📅 2026-11-28
+### [5dive](https://github.com/5dive-ai/5dive) ⭐ 137 | 🐛 4 | 🌐 Shell | 📅 2026-11-29
 
 `Shell` · `MIT` · Self-hosted / CLI · 🟡 active
 
@@ -503,7 +511,7 @@ Open-source desktop AI agent for business automation — lead generation, knowle
 * **Replaces:** Cloud-hosted business automation and lead-generation agents
 * **Edge:** Local-first: SQLite + sqlite-vec storage, permission-gated tools, skills/plugins/MCP servers. Cron scheduling, subagents, Puppeteer browser automation for lead-gen/outreach loops.
 
-### [kwant](https://github.com/alexsergivan/kwant) ⭐ 699 | 🐛 183 | 🌐 Rust | 📅 2026-11-28
+### [kwant](https://github.com/alexsergivan/kwant) ⭐ 700 | 🐛 196 | 🌐 Rust | 📅 2026-11-29
 
 `Rust` · `AGPL-3.0` · Self-hosted binary, Mac app, Linux .deb/AppImage · 🟡 active
 
@@ -515,7 +523,7 @@ Self-hosted team of AI bots in one binary that share chats, hand work to each ot
 
 ***
 
-### [OpenAmer](https://github.com/openamer/openamer) ⭐ 10 | 🐛 53 | 🌐 Python | 📅 2026-11-28
+### [OpenAmer](https://github.com/openamer/openamer) ⭐ 10 | 🐛 53 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟡 active
 
@@ -529,13 +537,13 @@ Windows-native agent runtime that operates the real desktop (filesystem, termina
 
 Where agent-generated code actually runs, and how agents touch the web.
 
-### [E2B](https://github.com/e2b-dev/E2B) ⭐ 15,048 | 🐛 143 | 🌐 Python | 📅 2026-11-27
+### [E2B](https://github.com/e2b-dev/E2B) ⭐ 15,064 | 🐛 144 | 🌐 Python | 📅 2026-11-29
 
 `TypeScript + Go` · `Apache-2.0` · SDK + self-hostable infra · 🟢 stable
 
 Secure cloud sandboxes for running AI-generated code, built on Firecracker microVMs.
 
-* **Edge:** microVM isolation gives each sandbox its own kernel — a genuine security boundary, not just a container namespace. That distinction matters the moment you execute code a model wrote. Python and JS SDKs, plus [e2b-dev/infra](https://github.com/e2b-dev/infra) ⭐ 1,890 | 🐛 177 | 🌐 Go | 📅 2026-11-27 if you need to run the whole platform yourself.
+* **Edge:** microVM isolation gives each sandbox its own kernel — a genuine security boundary, not just a container namespace. That distinction matters the moment you execute code a model wrote. Python and JS SDKs, plus [e2b-dev/infra](https://github.com/e2b-dev/infra) ⭐ 1,893 | 🐛 177 | 🌐 Go | 📅 2026-11-29 if you need to run the whole platform yourself.
 * **Replaces:** proprietary code-interpreter backends
 
 ### [Daytona](https://github.com/daytonaio/daytona) ⚠️ Archived
@@ -547,7 +555,7 @@ Sandbox runtime for AI agents with fast warm-pool starts and filesystems that pe
 * **Replaces:** E2B (when you need persistence over isolation strength)
 * **Edge:** sandboxes can pause, resume, and outlive a single session, which is what long-horizon agents actually need. Container-based rather than microVM, so treat the isolation as weaker than E2B's — fine for your own code, think twice for genuinely untrusted input.
 
-### [browser-use](https://github.com/browser-use/browser-use) ⭐ 122,277 | 🐛 600 | 🌐 Python | 📅 2026-11-28
+### [browser-use](https://github.com/browser-use/browser-use) ⭐ 122,348 | 🐛 598 | 🌐 Python | 📅 2026-11-28
 
 `Python` · `MIT` · Library · 🟡 active
 
@@ -565,7 +573,7 @@ Gives repository-aware coding agents one isolated WPE WebKit session for determi
 * **Replaces:** Browserbase when the requirement is a self-hosted, single-session verification runtime rather than a managed browser service.
 * **Edge:** uses WPE WebKit instead of Chromium/CDP and keeps one ordered JSONL command loop alive across native pointer and keyboard input, DOM checks, and PNG capture. The standalone smoke flow can run against an offline fixture with container networking disabled, and the repository publishes its benchmark method, raw samples, and limitations.
 
-### [Skyvern](https://github.com/Skyvern-AI/skyvern) ⭐ 23,558 | 🐛 321 | 🌐 Python | 📅 2026-11-28
+### [Skyvern](https://github.com/Skyvern-AI/skyvern) ⭐ 23,563 | 🐛 322 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `AGPL-3.0` · Library + server · 🟢 stable
 
@@ -574,7 +582,7 @@ Browser automation driven by computer vision instead of DOM selectors.
 * **Replaces:** Stagehand, brittle Playwright scraping suites
 * **Edge:** because it navigates visually, a site redesign doesn't break your selectors — the usual reason scraping pipelines rot. **Check the license:** AGPL-3.0, and the anti-bot pieces are held back for the paid cloud. That combination rules it out for some commercial use.
 
-### [Open Interpreter](https://github.com/openinterpreter/openinterpreter) ⭐ 68,987 | 🐛 32 | 🌐 Rust | 📅 2026-11-28
+### [Open Interpreter](https://github.com/openinterpreter/openinterpreter) ⭐ 68,998 | 🐛 32 | 🌐 Rust | 📅 2026-11-28
 
 `Python` · `MIT` · CLI + Desktop · 🟢 stable
 
@@ -584,7 +592,7 @@ Lets Language Models run code locally on your computer to edit videos, analyze d
 * **Backends:** Local models (Ollama, LM Studio) or hosted APIs (OpenAI, Anthropic)
 * **Edge:** Runs directly in your local terminal environment with full access to system utilities, internet, and python packages without cloud execution limits.
 
-### [Superagent](https://github.com/pungme/superagent-desktop) ⭐ 39 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+### [Superagent](https://github.com/pungme/superagent-desktop) ⭐ 39 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript + Swift` · `MIT` · Desktop app · 🟡 active
 
@@ -600,7 +608,7 @@ macOS desktop app that gives Claude Code and Codex a real browser to drive, an i
 
 Libraries for building multi-agent and tool-using systems.
 
-### [LangGraph](https://github.com/langchain-ai/langgraph) ⭐ 45,544 | 🐛 506 | 🌐 Python | 📅 2026-11-26
+### [LangGraph](https://github.com/langchain-ai/langgraph) ⭐ 45,581 | 🐛 507 | 🌐 Python | 📅 2026-11-29
 
 `Python + JS` · `MIT` · 🟢 stable
 
@@ -608,7 +616,7 @@ Build agents as stateful graphs — nodes, edges, and explicit control flow, wit
 
 * **Edge:** Durable execution: an agent can pause for hours awaiting human approval and resume with full state. The right choice when you need a *reliable* agent, not a demo.
 
-### [CrewAI](https://github.com/crewAIInc/crewAI) ⭐ 61,339 | 🐛 1,366 | 🌐 Python | 📅 2026-11-28
+### [CrewAI](https://github.com/crewAIInc/crewAI) ⭐ 61,365 | 🐛 1,366 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟢 stable
 
@@ -625,7 +633,7 @@ Microsoft's framework for multi-agent conversation — agents talk to each other
 
 * **Edge:** Async event-driven core with a distributed runtime and cross-language support. AutoGen Studio gives a no-code prototyping UI.
 
-### [smolagents](https://github.com/huggingface/smolagents) ⭐ 30,577 | 🐛 598 | 🌐 Python | 📅 2026-11-26
+### [smolagents](https://github.com/huggingface/smolagents) ⭐ 30,587 | 🐛 609 | 🌐 Python | 📅 2026-11-26
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -633,7 +641,7 @@ Hugging Face's minimal agent library — the core logic is about a thousand line
 
 * **Edge:** The fastest path to a working single-agent loop. Code agents write Python actions instead of emitting JSON tool calls, which is measurably more reliable for multi-step tasks. Read it end-to-end in an afternoon.
 
-### [Google ADK](https://github.com/google/adk-python) ⭐ 22,411 | 🐛 669 | 🌐 Python | 📅 2026-11-28
+### [Google ADK](https://github.com/google/adk-python) ⭐ 22,440 | 🐛 684 | 🌐 Python | 📅 2026-11-28
 
 `Python + Java` · `Apache-2.0` · 🟢 stable
 
@@ -641,7 +649,7 @@ Code-first toolkit for building, evaluating, and deploying multi-agent systems.
 
 * **Edge:** Model-agnostic and deployment-agnostic despite the Google name. Built-in evaluation and a local dev UI close the "how do I know my agent got worse?" gap that most frameworks ignore.
 
-### [Pydantic AI](https://github.com/pydantic/pydantic-ai) ⭐ 21,436 | 🐛 2,184 | 🌐 Python | 📅 2026-11-28
+### [Pydantic AI](https://github.com/pydantic/pydantic-ai) ⭐ 21,452 | 🐛 2,178 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟢 stable
 
@@ -649,7 +657,7 @@ Agent framework from the Pydantic team — type-safe, structured outputs, depend
 
 * **Edge:** If you already trust Pydantic for validation, this brings the same rigor to LLM I/O. Feels like FastAPI for agents.
 
-### [DSPy](https://github.com/stanfordnlp/dspy) ⭐ 39,285 | 🐛 859 | 🌐 Python | 📅 2026-11-25
+### [DSPy](https://github.com/stanfordnlp/dspy) ⭐ 39,306 | 🐛 861 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟢 stable
 
@@ -657,7 +665,7 @@ Program LLMs instead of prompting them — declare modules and let optimizers co
 
 * **Edge:** Replaces manual prompt-tweaking with systematic optimization against a metric. Swap the model, recompile, keep the quality.
 
-### [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,082 | 🐛 5,616 | 🌐 Python | 📅 2026-11-28
+### [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,127 | 🐛 5,632 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟢 stable
 
@@ -666,7 +674,7 @@ One OpenAI-compatible interface for 100+ LLM providers, plus a proxy with keys, 
 * **Replaces:** OpenRouter (hosted)
 * **Edge:** The single most useful piece of plumbing in the stack. Provider outage → automatic fallback. Per-team budgets and spend tracking come free.
 
-### [Haystack](https://github.com/deepset-ai/haystack) ⭐ 27,127 | 🐛 192 | 🌐 Python | 📅 2026-11-27
+### [Haystack](https://github.com/deepset-ai/haystack) ⭐ 27,131 | 🐛 196 | 🌐 Python | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -736,7 +744,7 @@ Agent skills (SKILL.md) that teach coding agents to run looot data jobs such as 
 * **Backends:** Claude Code, Codex, Cursor and other MCP clients
 * **Edge:** One API key and one prepaid balance cover 300+ data providers. The agent sees the price before each run, and a failed call costs $0.
 
-### [Muster](https://github.com/oliveralerubio/muster) ⭐ 0 | 🐛 3 | 🌐 Rust | 📅 2026-11-25
+### [Muster](https://github.com/oliveralerubio/muster) ⭐ 0 | 🐛 3 | 🌐 Rust | 📅 2026-11-29
 
 `Rust` · `Apache-2.0` · CLI + web UI + stdio MCP server · 🟡 active
 
@@ -752,7 +760,7 @@ Local-first configuration, Agent Skills, MCP server, and encrypted secrets manag
 
 The emerging standard for connecting models to tools and data.
 
-### [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 9,788 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-28
+### [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 9,793 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-29
 
 `MIT` · 🟢 stable
 
@@ -760,7 +768,7 @@ The protocol itself — open standard for exposing tools, resources, and prompts
 
 * **Edge:** Write an integration once; every MCP-capable client (Claude Code, OpenCode, Cline, Continue, and more) can use it.
 
-### [MCP Servers](https://github.com/modelcontextprotocol/servers) ⭐ 92,317 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-27
+### [MCP Servers](https://github.com/modelcontextprotocol/servers) ⭐ 92,352 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-27
 
 `MIT` · 🟡 active
 
@@ -768,7 +776,7 @@ Reference implementations — filesystem, git, fetch, memory, and dozens of comm
 
 * **Edge:** The fastest way to learn the protocol is to read a 200-line server that already works.
 
-### [Transmitly MCP](https://github.com/Transmitly-io/mcp) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26
+### [Transmitly MCP](https://github.com/Transmitly-io/mcp) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29
 
 `JavaScript` · `MIT` · Local MCP · 🟡 active
 
@@ -793,7 +801,7 @@ Local MCP bridge that lets an existing ChatGPT conversation operate the Mac wher
 
 * **Edge:** ChatGPT stays the reasoning layer and the bridge makes no model calls. Unlike a narrow filesystem or shell MCP, it is deliberately built for developer-machine parity and real interactive terminals. **Security tradeoff:** it is intentionally not sandboxed and runs with the macOS user's effective permissions, so it is only appropriate when that level of machine access is explicitly wanted.
 
-### [Oh My Android](https://github.com/ateymoori/oh-my-android) ⭐ 169 | 🐛 4 | 🌐 Swift | 📅 2026-11-28
+### [Oh My Android](https://github.com/ateymoori/oh-my-android) ⭐ 169 | 🐛 4 | 🌐 Swift | 📅 2026-11-29
 
 `Swift` · `MIT` · macOS app / MCP · 🟡 active
 
@@ -801,7 +809,7 @@ Native macOS control panel for the Android Emulator and adb devices, with a buil
 
 * **Edge:** `screenshot` is scaled to 1 px = 1 dp and `get_ui` returns a compact UI tree with refs (about 10× smaller than raw `uiautomator` XML), so positions match layout code and the agent can tap by ref. The same 18 tools switch dark mode, font scale, locale/RTL, TalkBack and network, and read logcat, SharedPreferences and SQLite, on emulators and USB or Wi-Fi phones; the server is one native binary with no runtime dependencies and no network access. **Known limit:** macOS 26+ on Apple silicon only.
 
-### [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,590 | 🐛 27 | 🌐 Rust | 📅 2026-11-28
+### [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,603 | 🐛 26 | 🌐 Rust | 📅 2026-11-28
 
 `Rust + TypeScript` · `Screenpipe Commercial License` (source-available, not OSI) · Desktop + MCP + local API · 🟡 active
 
@@ -809,7 +817,7 @@ Captures screen text and audio history so agents can retrieve context from past 
 
 * **Edge:** Searches captured activity across apps with time and app filters, rather than relying on manually pasted context. MCP requires a running Screenpipe recorder and local API key; desktop Settings > Connections configures the connection. Raw history stays local by default, while configured cloud AI, transcription, sync, and integrations can send context off-device.
 
-### [MCP Inspector](https://github.com/modelcontextprotocol/inspector) ⭐ 11,381 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-27
+### [MCP Inspector](https://github.com/modelcontextprotocol/inspector) ⭐ 11,387 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-27
 
 `TypeScript` · `MIT` · 🟡 active
 
@@ -817,7 +825,7 @@ Official developer tool for testing and debugging MCP servers.
 
 * **Edge:** shows you the actual protocol traffic — tool calls, resources, errors — instead of leaving you guessing why a client won't load your server. First thing to reach for when an MCP integration silently does nothing.
 
-### [FastMCP](https://github.com/jlowin/fastmcp) ⭐ 28,801 | 🐛 157 | 🌐 Python | 📅 2026-11-28
+### [FastMCP](https://github.com/jlowin/fastmcp) ⭐ 28,812 | 🐛 165 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟡 active
 
@@ -845,7 +853,7 @@ Local semantic code index with an MCP server on top — search and navigate a co
 * **Backends:** local embeddings via fastembed, or a hosted provider if you'd rather offload it
 * **Edge:** runs entirely locally, and embeddings are your choice. **Known weakness:** first index on a large repo is slow, and semantic search is genuinely bad at structural questions — "find every implementation of this trait" wants a structural index, not embeddings, so you need separate structural tools and have to know which kind of question you're asking before you search. Early-stage; treat it accordingly.
 
-### [ContextStream](https://github.com/contextstream/mcp-server) ⭐ 49 | 🐛 4 | 🌐 Rust | 📅 2026-11-28
+### [ContextStream](https://github.com/contextstream/mcp-server) ⭐ 49 | 🐛 2 | 🌐 Rust | 📅 2026-11-29
 
 `Rust` · `MIT` · MCP · 🟡 active
 
@@ -855,7 +863,7 @@ Shared project context and semantic code search over MCP for AI coding agents.
 * **Backends:** local OSS server (`@contextstream/mcp-server`) or hosted remote MCP (`https://mcp.contextstream.io/mcp`)
 * **Edge:** shared project context across MCP clients not locked to one editor
 
-### [mcpreflight](https://github.com/xka0085-byte/mcpreflight) ⭐ 0 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-28
+### [mcpreflight](https://github.com/xka0085-byte/mcpreflight) ⭐ 0 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-29
 
 `JavaScript` · `MIT` · CLI · 🟠 experimental
 
@@ -864,7 +872,7 @@ Read-only preflight inspector and linter for MCP tool schemas and x402 HTTP paym
 * **Replaces:** Manual curl inspection, ad-hoc JSON schema validation for MCP endpoints
 * **Edge:** Runs zero-dependency preflight checks without credentials, verifying discovery manifests (`/.well-known/mcp/server.json`) and SHA-256 body digests before clients or payment buyers connect.
 
-### [Folio Wiki](https://github.com/evergreen-it-dev/folio) ⭐ 96 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28
+### [Folio Wiki](https://github.com/evergreen-it-dev/folio) ⭐ 101 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · Self-hosted / Docker + MCP · 🟡 active
 
@@ -873,7 +881,7 @@ Team wiki whose pages are Markdown files in a Git repository, with a built-in MC
 * **Replaces:** Confluence and Notion as the place where an agent finds team conventions, runbooks and decisions
 * **Edge:** The MCP server ships inside the app (Streamable HTTP, OAuth 2.1 or a personal access token) and acts with the signed-in user's rights. Agent edits land in Git history under that user's name, so they can be reviewed and reverted like any commit.
 
-### [ClickHouse Loom](https://github.com/ClickHouse/loom) ⭐ 249 | 🐛 195 | 🌐 Python | 📅 2026-11-28
+### [ClickHouse Loom](https://github.com/ClickHouse/loom) ⭐ 253 | 🐛 206 | 🌐 Python | 📅 2026-11-29
 
 `Python + TypeScript` · `Apache-2.0` · Self-hosted MCP server · 🟢 stable
 
@@ -902,7 +910,7 @@ Persistent memory for MCP clients over any folder of markdown notes, Obsidian va
 * **Replaces:** Hosted agent-memory services, when the memory should stay in your own notes
 * **Edge:** Vector search finds the entry points, then the `[[wikilinks]]` already in the notes act as the graph, so no graph database or ETL pass is needed. In the project's 202-note bench vault, a note the vector pass misses in its top 12 comes in second through one graph hop.
 
-### [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28
+### [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · MCP server (stdio + remote) · 🟡 active
 
@@ -929,7 +937,7 @@ Audits any remote MCP server URL against Claude, ChatGPT, Gemini, and MCP Regist
 * **Replaces:** Ad-hoc `curl` initialize probes and manual compatibility checks across Claude, ChatGPT, and Gemini
 * **Edge:** Runs as a local CLI, a GitHub Action in CI, or a keyless remote Streamable HTTP MCP server (`https://mcp.zovo.one/stamp/mcp`) with a web checker at `https://www.mcpstamp.com/check/`. **Known limits:** Targets remote HTTP/SSE MCP endpoints rather than local stdio-only servers.
 
-### [AlphaSift](https://github.com/ZhuLinsen/alphasift) ⭐ 611 | 🐛 0 | 🌐 Python | 📅 2026-11-28
+### [AlphaSift](https://github.com/ZhuLinsen/alphasift) ⭐ 626 | 🐛 1 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · CLI + local MCP server · 🟡 active
 
@@ -939,7 +947,7 @@ Read-only equity screening CLI and local stdio MCP server across 7 markets (CN, 
 * **Edge:** Zero-dependency stdio MCP (`alphasift mcp`) exposes 14 read-only tools and 4 resources backed by auditable YAML strategies, market-regime/overhead gates, and a public daily T+N benchmark.
 * **Known limits:** Research and screening engine only — does not execute live trades, model dividends or suspensions in T+N checks, or run full-universe coverage outside A-shares (non-CN markets rely on Yahoo Finance screener queries).
 
-### [CutVoke](https://github.com/frankShan001/CutVoke) ⭐ 53 | 🐛 13 | 🌐 Python | 📅 2026-11-28
+### [CutVoke](https://github.com/frankShan001/CutVoke) ⭐ 55 | 🐛 19 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · Desktop app + local MCP server · 🟡 active
 
@@ -954,7 +962,7 @@ Local-first desktop video editor (Windows, macOS, Linux) with a built-in MCP ser
 
 Run models on your own hardware.
 
-### [Ollama](https://github.com/ollama/ollama) ⭐ 188,406 | 🐛 4,828 | 🌐 Go | 📅 2026-11-28
+### [Ollama](https://github.com/ollama/ollama) ⭐ 188,527 | 🐛 4,849 | 🌐 Go | 📅 2026-11-29
 
 `Go` · `MIT` · 🟢 stable
 
@@ -963,7 +971,7 @@ Download and run open models with one command. The default entry point to local 
 * **Replaces:** OpenAI API (for local workloads)
 * **Edge:** `ollama run <model>` and you're done — it handles fetching, quantization, GPU offload, and serving an OpenAI-compatible API. The largest model library and the widest tool support of any local runtime.
 
-### [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 136,497 | 🐛 2,674 | 🌐 C++ | 📅 2026-11-28
+### [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 136,635 | 🐛 2,712 | 🌐 C++ | 📅 2026-11-29
 
 `C/C++` · `MIT` · 🟢 stable
 
@@ -971,7 +979,7 @@ The inference engine most local tooling is built on. Runs LLMs on CPU, CUDA, Met
 
 * **Edge:** Extreme portability — a laptop, a Raspberry Pi, a Mac Studio, a server farm. GGUF quantization is the reason a large model fits on consumer hardware.
 
-### [Jan](https://github.com/menloresearch/jan) ⭐ 46,261 | 🐛 589 | 🌐 Rust | 📅 2026-11-23
+### [Jan](https://github.com/menloresearch/jan) ⭐ 46,285 | 🐛 589 | 🌐 Rust | 📅 2026-11-23
 
 `TypeScript` · `AGPL-3.0` · Desktop · 🟢 stable
 
@@ -980,7 +988,7 @@ Offline ChatGPT alternative that runs entirely on your machine.
 * **Replaces:** ChatGPT desktop, LM Studio (which is only partially open)
 * **Edge:** Fully open desktop UX with local-first data storage, plus an optional OpenAI-compatible local server.
 
-### [MLC LLM](https://github.com/mlc-ai/mlc-llm) ⭐ 23,405 | 🐛 369 | 🌐 Python | 📅 2026-11-21
+### [MLC LLM](https://github.com/mlc-ai/mlc-llm) ⭐ 23,431 | 🐛 369 | 🌐 Python | 📅 2026-11-21
 
 `Python + C++` · `Apache-2.0` · 🟢 stable
 
@@ -989,7 +997,7 @@ Universal LLM deployment engine — native GPU acceleration on iOS, Android, des
 * **Replaces:** Ollama (on mobile), cloud inference for on-device apps
 * **Edge:** the only serious path to running an LLM on a phone's GPU. **Known weakness:** model support is limited to what's been compiled for the target, and when compilation or inference fails the errors are opaque.
 
-### [WebLLM](https://github.com/mlc-ai/web-llm) ⭐ 19,416 | 🐛 160 | 🌐 TypeScript | 📅 2026-11-20
+### [WebLLM](https://github.com/mlc-ai/web-llm) ⭐ 19,420 | 🐛 160 | 🌐 TypeScript | 📅 2026-11-20
 
 `TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -997,7 +1005,7 @@ LLM inference entirely in the browser via WebGPU.
 
 * **Edge:** no server, no API key, no data leaving the tab — which makes a whole class of privacy-sensitive apps possible. **Known weakness:** requires WebGPU, so Safari and Firefox support is the limiting factor, and out-of-memory device-lost errors are common on modest GPUs.
 
-### [llamafile](https://github.com/Mozilla-Ocho/llamafile) ⭐ 26,741 | 🐛 208 | 🌐 C++ | 📅 2026-11-09
+### [llamafile](https://github.com/Mozilla-Ocho/llamafile) ⭐ 26,751 | 🐛 208 | 🌐 C++ | 📅 2026-11-09
 
 `C/C++` · `Apache-2.0` · 🟢 stable
 
@@ -1005,7 +1013,7 @@ Distribute an entire LLM as one executable file that runs on multiple OSes witho
 
 * **Edge:** Unbeatable for shipping a model to a non-technical user. One file. Double-click. Done.
 
-### [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) ⭐ 4,192 | 🐛 26 | 🌐 Python | 📅 2026-11-28
+### [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) ⭐ 4,191 | 🐛 25 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟡 active
 
@@ -1020,7 +1028,7 @@ OpenAI-compatible inference server built specifically for Apple Silicon, on Appl
 
 Serving models at scale.
 
-### [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,770 | 🐛 11,283 | 🌐 Python | 📅 2026-11-28
+### [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,830 | 🐛 11,393 | 🌐 Python | 📅 2026-11-29
 
 `Python + CUDA` · `Apache-2.0` · 🟢 stable
 
@@ -1029,7 +1037,7 @@ High-throughput, memory-efficient inference and serving engine — the de facto 
 * **Replaces:** OpenAI API, Together AI
 * **Edge:** PagedAttention plus continuous batching gives order-of-magnitude throughput gains over naive serving. Tensor/pipeline parallelism scales across GPUs; the OpenAI-compatible API means clients need no changes.
 
-### [SGLang](https://github.com/sgl-project/sglang) ⭐ 39,164 | 🐛 7,513 | 🌐 Python | 📅 2026-11-28
+### [SGLang](https://github.com/sgl-project/sglang) ⭐ 39,184 | 🐛 7,551 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1037,7 +1045,7 @@ Fast serving framework with RadixAttention prefix caching and a structured gener
 
 * **Edge:** Wins on workloads with heavy shared prefixes (agents, few-shot, multi-turn) where prefix-cache reuse dominates. Excellent constrained-decoding support.
 
-### [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,600 | 🐛 231 | 🌐 Go | 📅 2026-11-28
+### [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,614 | 🐛 226 | 🌐 Go | 📅 2026-11-29
 
 `Go` · `MIT` · 🟢 stable
 
@@ -1054,7 +1062,7 @@ Hugging Face's production serving stack — the engine behind their inference en
 
 * **Edge:** Battle-tested Rust web server, token streaming, and tight integration with the HF ecosystem.
 
-### [Ray](https://github.com/ray-project/ray) ⭐ 44,401 | 🐛 3,897 | 🌐 Python | 📅 2026-11-28
+### [Ray](https://github.com/ray-project/ray) ⭐ 44,408 | 🐛 3,919 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1072,7 +1080,7 @@ Terminal-first AI gateway that puts provider routing, governed agent and knowled
 * **Backends:** deterministic local fake provider by default; configurable adapters for NVIDIA and OpenAI-compatible upstream providers
 * **Edge:** A fresh clone can prove the complete chat and MCP paths without credentials, while the CLI refuses to send when a real provider may be active unless the operator supplies `--allow-real-provider` for that command. Public-clone and container smoke checks keep the credential-free path under CI.
 
-### [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,097 | 🐛 1,667 | 🌐 Go | 📅 2026-11-28
+### [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,108 | 🐛 1,686 | 🌐 Go | 📅 2026-11-29
 
 `Go` · `Apache-2.0` · `Self-hosted gateway` · 🟢 stable
 
@@ -1104,7 +1112,7 @@ Self-hosted gateway that lets existing SDK clients invoke configured coding agen
 
 ## Chat UIs & Frontends
 
-### [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,737 | 🐛 252 | 🌐 Svelte | 📅 2026-11-27
+### [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,818 | 🐛 384 | 🌐 Svelte | 📅 2026-11-27
 
 `Python + Svelte` · `BSD-3-Clause` (with branding clause) · 🟢 stable
 
@@ -1113,7 +1121,7 @@ Feature-rich, self-hosted AI interface — the default UI for Ollama and OpenAI-
 * **Replaces:** ChatGPT Plus, Claude Pro
 * **Edge:** Multi-user with RBAC, built-in RAG over uploaded documents, web search, image generation, voice, and a Python function/pipeline plugin system. Runs fully offline.
 
-### [LibreChat](https://github.com/danny-avila/LibreChat) ⭐ 47,625 | 🐛 1,104 | 🌐 TypeScript | 📅 2026-11-28
+### [LibreChat](https://github.com/danny-avila/LibreChat) ⭐ 47,649 | 🐛 1,098 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · 🟢 stable
 
@@ -1122,7 +1130,7 @@ Every AI provider in one polished ChatGPT-style interface.
 * **Replaces:** ChatGPT Plus, Poe
 * **Edge:** Multi-provider in a single conversation, agents, code interpreter, artifacts, MCP support, and genuinely good multi-user auth. MIT with no branding restrictions.
 
-### [Lobe Chat](https://github.com/lobehub/lobe-chat) ⭐ 86,226 | 🐛 1,381 | 🌐 TypeScript | 📅 2026-11-28
+### [Lobe Chat](https://github.com/lobehub/lobe-chat) ⭐ 86,261 | 🐛 1,373 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Apache-2.0` (with conditions) · 🟢 stable
 
@@ -1130,7 +1138,7 @@ Modern chat framework with a plugin and agent-market ecosystem.
 
 * **Edge:** The best-looking option, with PWA and mobile support plus one-click Vercel deploy.
 
-### [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 68,727 | 🐛 360 | 🌐 JavaScript | 📅 2026-11-24
+### [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 68,757 | 🐛 365 | 🌐 JavaScript | 📅 2026-11-24
 
 `JavaScript` · `MIT` · 🟢 stable
 
@@ -1147,7 +1155,7 @@ Self-hosted delivery surface for publishing long Markdown and standalone HTML re
 * **Replaces:** private pastebins and chat-bound artifact viewers
 * **Edge:** Publisher and viewer credentials are separate trust boundaries. Markdown is sanitized, standalone HTML runs in a sandboxed iframe, and optional share links can be scoped and revoked without exposing the publishing credential.
 
-### [ThoughtDAG](https://github.com/chenxiachan/thoughtdag) ⭐ 814 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-23
+### [ThoughtDAG](https://github.com/chenxiachan/thoughtdag) ⭐ 816 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28
 
 `TypeScript` · `MIT` · Web · 🟠 experimental
 
@@ -1176,11 +1184,21 @@ An AI workspace for bringing model providers, tools, and files together across f
 * **Backends:** User-configured model API providers and installed, authenticated CLI providers such as Claude Code and Codex; availability depends on setup.
 * **Edge:** The Workshop lets users compose agents, equip them with tools, and arrange reusable workflows visually, making the harness inspectable and changeable.
 
+### [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) ⭐ 180 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-29
+
+`TypeScript` · `AGPL-3.0` · `macOS / Windows / Linux desktop` · 🟡 active
+
+Desktop app that runs open models on your own machine for chat, vision, image generation, voice and document Q\&A, and exposes them through one local OpenAI-compatible API.
+
+* **Replaces:** ChatGPT desktop app, LM Studio
+* **Backends:** Bundled `llama.cpp`, `stable-diffusion.cpp`, `whisper.cpp` and Kokoro TTS, with GGUF models from a built-in catalog or Hugging Face
+* **Edge:** One local endpoint (`http://127.0.0.1:7878/v1`, no key) serves chat, vision, image, audio and embeddings, so scripts and other tools can use the same local models the app runs. MCP servers plug into chat as tools, and the app can run headless as just the gateway. An optional paid Pro tier is closed source; the core is AGPL-3.0.
+
 ***
 
 ## Vector Databases
 
-### [Qdrant](https://github.com/qdrant/qdrant) ⭐ 35,750 | 🐛 891 | 🌐 Rust | 📅 2026-11-28
+### [Qdrant](https://github.com/qdrant/qdrant) ⭐ 35,764 | 🐛 894 | 🌐 Rust | 📅 2026-11-29
 
 `Rust` · `Apache-2.0` · 🟢 stable
 
@@ -1189,7 +1207,7 @@ Vector search engine with rich payload filtering, built for production.
 * **Replaces:** Pinecone
 * **Edge:** Written in Rust — predictable latency under load. Scalar/product/binary quantization cuts RAM dramatically. Filtered search stays accurate instead of degrading like naive pre/post-filtering.
 
-### [Milvus](https://github.com/milvus-io/milvus) ⭐ 46,755 | 🐛 1,563 | 🌐 Go | 📅 2026-11-28
+### [Milvus](https://github.com/milvus-io/milvus) ⭐ 46,756 | 🐛 1,566 | 🌐 Go | 📅 2026-11-29
 
 `Go + C++` · `Apache-2.0` · 🟢 stable
 
@@ -1197,7 +1215,7 @@ Distributed vector database built for billion-scale workloads.
 
 * **Edge:** Separated storage and compute, GPU indexing — the heaviest-duty option when the corpus genuinely is enormous. Milvus Lite covers local dev.
 
-### [Weaviate](https://github.com/weaviate/weaviate) ⭐ 16,970 | 🐛 905 | 🌐 Go | 📅 2026-11-28
+### [Weaviate](https://github.com/weaviate/weaviate) ⭐ 16,972 | 🐛 906 | 🌐 Go | 📅 2026-11-29
 
 `Go` · `BSD-3-Clause` · 🟢 stable
 
@@ -1205,7 +1223,7 @@ Vector database with built-in vectorization modules and a GraphQL API.
 
 * **Edge:** Module system embeds data for you at ingest. Native hybrid (BM25 + vector) search and multi-tenancy.
 
-### [Chroma](https://github.com/chroma-core/chroma) ⭐ 29,802 | 🐛 1,003 | 🌐 Rust | 📅 2026-11-28
+### [Chroma](https://github.com/chroma-core/chroma) ⭐ 29,805 | 🐛 1,004 | 🌐 Rust | 📅 2026-11-28
 
 `Rust + Python` · `Apache-2.0` · 🟢 stable
 
@@ -1213,7 +1231,7 @@ The batteries-included embedding database for AI applications.
 
 * **Edge:** `pip install chromadb` and you have a working vector store in four lines. The right default for prototypes; scale out later if you must.
 
-### [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,855 | 🐛 25 | 🌐 C | 📅 2026-11-27
+### [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,866 | 🐛 22 | 🌐 C | 📅 2026-11-29
 
 `C` · `PostgreSQL License` · 🟢 stable
 
@@ -1221,7 +1239,7 @@ Vector similarity search inside PostgreSQL.
 
 * **Edge:** No new infrastructure. Your embeddings live next to your relational data with real transactions, joins, and backups. Start here unless you've measured a reason not to.
 
-### [MongrelDB](https://github.com/visorcraft/MongrelDB) ⭐ 9 | 🐛 0 | 🌐 Rust | 📅 2026-11-25
+### [MongrelDB](https://github.com/visorcraft/MongrelDB) ⭐ 9 | 🐛 0 | 🌐 Rust | 📅 2026-11-29
 
 `Rust` · `MIT OR Apache-2.0` · Embedded + server · 🟠 experimental
 
@@ -1236,7 +1254,7 @@ Columnar database with AI-native retrieval — dense ANN, sparse vectors, full-t
 
 The retrieval quality layer. Swapping your embedding model usually beats swapping your vector database.
 
-### [FlagEmbedding / BGE](https://github.com/FlagOpen/FlagEmbedding) ⭐ 12,366 | 🐛 943 | 🌐 Python | 📅 2026-10-27
+### [FlagEmbedding / BGE](https://github.com/FlagOpen/FlagEmbedding) ⭐ 12,369 | 🐛 946 | 🌐 Python | 📅 2026-10-27
 
 `Python` · `MIT` · 🟢 stable
 
@@ -1245,7 +1263,7 @@ The BGE family — BGE-M3 embeddings and the BGE reranker models.
 * **Replaces:** OpenAI text-embedding-3, Cohere Embed, Cohere Rerank
 * **Edge:** BGE-M3 does dense, sparse (lexical), and multi-vector retrieval from one model across 100+ languages, so you get hybrid search without running two systems. Pairing BGE-M3 with a BGE reranker is the default open retrieval stack, and it runs on your own hardware with no per-query cost.
 
-### [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) ⭐ 19,313 | 🐛 1,332 | 🌐 Python | 📅 2026-11-27
+### [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) ⭐ 19,315 | 🐛 1,340 | 🌐 Python | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1257,7 +1275,7 @@ The library for computing, training, and fine-tuning text embeddings.
 
 ## RAG Frameworks
 
-### [LlamaIndex](https://github.com/run-llama/llama_index) ⭐ 53,048 | 🐛 1,620 | 🌐 Python | 📅 2026-11-26
+### [LlamaIndex](https://github.com/run-llama/llama_index) ⭐ 53,073 | 🐛 1,622 | 🌐 Python | 📅 2026-11-26
 
 `Python + TypeScript` · `MIT` · 🟢 stable
 
@@ -1265,7 +1283,7 @@ The data framework for LLM applications — ingestion, indexing, retrieval, and 
 
 * **Edge:** Hundreds of data connectors (LlamaHub) and the deepest library of retrieval strategies — hierarchical, recursive, hybrid, auto-merging. When naive top-k retrieval isn't good enough, the fix is usually already implemented here.
 
-### [RAGFlow](https://github.com/infiniflow/ragflow) ⭐ 94,865 | 🐛 1,343 | 🌐 Go | 📅 2026-11-27
+### [RAGFlow](https://github.com/infiniflow/ragflow) ⭐ 94,904 | 🐛 1,357 | 🌐 Go | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1273,7 +1291,7 @@ RAG engine built on deep document understanding — layout-aware parsing of PDFs
 
 * **Edge:** Document parsing is where most RAG systems actually fail. RAGFlow treats it as the core problem and shows you citation-grounded chunks so you can debug retrieval visually.
 
-### [Dify](https://github.com/langgenius/dify) ⭐ 162,055 | 🐛 1,334 | 🌐 Python | 📅 2026-11-28
+### [Dify](https://github.com/langgenius/dify) ⭐ 162,118 | 🐛 1,337 | 🌐 Python | 📅 2026-11-29
 
 `Python + TypeScript` · `Apache-2.0` (with conditions) · 🟢 stable
 
@@ -1282,7 +1300,7 @@ Production-ready platform for agentic workflows — visual builder, RAG pipeline
 * **Replaces:** OpenAI GPTs platform, Vertex AI Agent Builder
 * **Edge:** Non-engineers can build and ship an internal AI tool without touching code, while engineers keep API access to everything. Self-hosted, so your data stays put.
 
-### [Docling](https://github.com/docling-project/docling) ⭐ 71,176 | 🐛 1,124 | 🌐 Python | 📅 2026-11-28
+### [Docling](https://github.com/docling-project/docling) ⭐ 71,198 | 🐛 1,132 | 🌐 Python | 📅 2026-11-28
 
 `Python` · `MIT` · 🟢 stable
 
@@ -1290,7 +1308,7 @@ Parse PDF, DOCX, PPTX, HTML, and images into structured, LLM-ready formats.
 
 * **Edge:** Layout and table-structure models that handle real-world documents. Plugs directly into LlamaIndex and LangChain.
 
-### [Unstructured](https://github.com/Unstructured-IO/unstructured) ⭐ 15,803 | 🐛 500 | 🌐 HTML | 📅 2026-11-24
+### [Unstructured](https://github.com/Unstructured-IO/unstructured) ⭐ 15,805 | 🐛 502 | 🌐 HTML | 📅 2026-11-24
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1310,7 +1328,7 @@ Fits retrieved documents, chat history and tool output into a token budget befor
 
 ## Fine-Tuning & Training
 
-### [Unsloth](https://github.com/unslothai/unsloth) ⭐ 80,433 | 🐛 619 | 🌐 Python | 📅 2026-11-28
+### [Unsloth](https://github.com/unslothai/unsloth) ⭐ 80,501 | 🐛 584 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1318,7 +1336,7 @@ Fine-tune LLMs roughly 2x faster with far less VRAM, without accuracy loss.
 
 * **Edge:** Hand-written Triton kernels and a manual backprop engine. Makes fine-tuning a mid-size model on a single free Colab GPU realistic instead of aspirational.
 
-### [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) ⭐ 12,754 | 🐛 264 | 🌐 Python | 📅 2026-11-27
+### [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) ⭐ 12,756 | 🐛 264 | 🌐 Python | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1326,7 +1344,7 @@ Post-training framework configured entirely through YAML — full fine-tune, LoR
 
 * **Edge:** One config file describes the entire run, which makes experiments reproducible and diffable in git.
 
-### [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) ⭐ 76,315 | 🐛 1,275 | 🌐 Python | 📅 2026-11-28
+### [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) ⭐ 76,318 | 🐛 1,277 | 🌐 Python | 📅 2026-11-28
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1334,7 +1352,7 @@ Unified fine-tuning for 100+ models, with a web UI.
 
 * **Edge:** Zero-code training via LlamaBoard. The widest model coverage of any tuning toolkit.
 
-### [PEFT](https://github.com/huggingface/peft) ⭐ 21,925 | 🐛 126 | 🌐 Python | 📅 2026-11-27
+### [PEFT](https://github.com/huggingface/peft) ⭐ 21,932 | 🐛 128 | 🌐 Python | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1342,7 +1360,7 @@ Hugging Face's parameter-efficient fine-tuning library — LoRA, QLoRA, adapters
 
 * **Edge:** The reference implementation everything else builds on. Integrates directly with Transformers, Accelerate, and TRL.
 
-### [Distilabel](https://github.com/argilla-io/distilabel) ⭐ 3,472 | 🐛 126 | 🌐 Python | 📅 2026-11-23
+### [Distilabel](https://github.com/argilla-io/distilabel) ⭐ 3,473 | 🐛 126 | 🌐 Python | 📅 2026-11-23
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1350,7 +1368,7 @@ Synthetic data pipelines for SFT and preference tuning, from the Argilla team.
 
 * **Edge:** treats dataset generation as a reproducible pipeline rather than a pile of one-off scripts, and loops through Argilla so a human can curate what the model generated. The bottleneck in fine-tuning is almost always data, not compute.
 
-### [TRL](https://github.com/huggingface/trl) ⭐ 19,851 | 🐛 279 | 🌐 Python | 📅 2026-11-28
+### [TRL](https://github.com/huggingface/trl) ⭐ 19,863 | 🐛 279 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1370,7 +1388,7 @@ Builds, pre-trains, fine-tunes and serves LLMs in F#/.NET on TorchSharp, with no
 
 ## Evals, Testing & Guardrails
 
-### [promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,788 | 🐛 1,095 | 🌐 TypeScript | 📅 2026-11-28
+### [promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,816 | 🐛 1,113 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` · 🟢 stable
 
@@ -1388,7 +1406,7 @@ Deterministic contract harness that links Markdown specs to TypeScript implement
 * **Backends:** Claude Code, Codex
 * **Edge:** Parses `*.cage.mdx` specs into TypeScript contract checks, tracks `@invariant`/`@covers` links, and fingerprints spec, code, test, and import material to detect stale reviews. It does not run tests or prove semantic correctness.
 
-### [agent-qa](https://github.com/vostride/agent-qa) ⭐ 827 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24
+### [agent-qa](https://github.com/vostride/agent-qa) ⭐ 828 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24
 
 `TypeScript` · `FSL-1.1-ALv2` (fair-code; converts to `Apache-2.0`) · CLI, dashboard, MCP · 🟠 experimental
 
@@ -1397,7 +1415,7 @@ The self-improving QA agent for software teams, with natural-language web and mo
 * **Backends:** OpenAI- and Anthropic-compatible endpoints, Gemini, and local models
 * **Edge:** Stores product, suite, test, and healed-step observations as versioned execution memory, then reuses that context on later runs. Ships a dashboard, CLI, MCP server, and three agent skills in one repository.
 
-### [ClawBench](https://github.com/reacher-z/ClawBench) ⭐ 1,375 | 🐛 136 | 🌐 Python | 📅 2026-11-05
+### [ClawBench](https://github.com/reacher-z/ClawBench) ⭐ 1,379 | 🐛 136 | 🌐 Python | 📅 2026-11-05
 
 `Python` · `Apache-2.0` · Docker/browser harness · 🟡 active
 
@@ -1405,7 +1423,7 @@ Evaluate web agents on 153 everyday tasks across 144 live websites, with the fin
 
 * **Edge:** Captures session replay, screenshots, HTTP traffic, browser actions, and agent messages in one reproducible run, making failures diagnosable beyond a final pass/fail score.
 
-### [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) ⭐ 827 | 🐛 102 | 🌐 Python | 📅 2026-11-17
+### [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) ⭐ 846 | 🐛 102 | 🌐 Python | 📅 2026-11-17
 
 `Python` · `Apache-2.0` (code) · Harbor/Docker benchmark · 🟠 experimental
 
@@ -1413,7 +1431,7 @@ Evaluate coding agents reconstructing full-stack websites through browser explor
 
 * **Edge:** Uses native Harbor task directories, an explicit candidate compile/runtime contract and a separate no-network verifier; complete task artifacts follow the linked HF access process.
 
-### [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,722 | 🐛 949 | 🌐 Python | 📅 2026-11-27
+### [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,732 | 🐛 948 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1421,7 +1439,7 @@ Evaluate coding agents reconstructing full-stack websites through browser explor
 
 * **Edge:** Feels like a normal test suite. G-Eval, faithfulness, answer relevancy, hallucination, and RAG-specific metrics run locally on the model of your choice.
 
-### [Ragas](https://github.com/explodinggradients/ragas) ⭐ 16,449 | 🐛 609 | 🌐 Python | 📅 2026-11-14
+### [Ragas](https://github.com/explodinggradients/ragas) ⭐ 16,470 | 🐛 611 | 🌐 Python | 📅 2026-11-14
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1429,7 +1447,7 @@ Evaluation toolkit for RAG pipelines.
 
 * **Edge:** Splits retrieval quality from generation quality, so you know which half to fix. Can synthesize a test set from your own documents.
 
-### [Guardrails](https://github.com/guardrails-ai/guardrails) ⭐ 7,651 | 🐛 62 | 🌐 Python | 📅 2026-11-24
+### [Guardrails](https://github.com/guardrails-ai/guardrails) ⭐ 7,652 | 🐛 62 | 🌐 Python | 📅 2026-11-24
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1437,7 +1455,7 @@ Add input/output validators to LLM applications — structure, safety, PII, and 
 
 * **Edge:** Validators are composable and re-ask the model on failure rather than just erroring out.
 
-### [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,599 | 🐛 302 | 🌐 Python | 📅 2026-11-27
+### [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,607 | 🐛 303 | 🌐 Python | 📅 2026-11-27
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1445,7 +1463,7 @@ Programmable rails for conversational systems, defined in the Colang modeling la
 
 * **Edge:** Dialogue-level control — keep a bot on topic, block jailbreaks, enforce a conversation flow.
 
-### [Garak](https://github.com/NVIDIA/garak) ⭐ 10,219 | 🐛 621 | 🌐 Python | 📅 2026-11-25
+### [Garak](https://github.com/NVIDIA/garak) ⭐ 10,238 | 🐛 650 | 🌐 Python | 📅 2026-11-25
 
 `Python` · `Apache-2.0` · 🟢 stable
 
@@ -1483,11 +1501,21 @@ Regression-test an LLM app or agent before switching models: replay the same cas
 * **Backends:** Any model LiteLLM supports, including self-hosted endpoints (vLLM, Ollama)
 * **Edge:** Built around paired comparisons: per-case tool-call and output diffs, paired tests with confidence intervals and multiple-comparison correction, and a policy verdict that can gate a PR. A capture SDK records real production runs to use as the test set.
 
+### [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) ⭐ 0 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-24
+
+`TypeScript` · `MIT` · CLI (Deno) · 🟠 experimental
+
+Runs 18 tests of AI agent behavior across 6 dimensions on your own machine, graded by a judge model you choose.
+
+* **Replaces:** Ad-hoc manual review of agent transcripts and one-off judge prompts
+* **Backends:** OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama (local, no key), or any OpenAI-compatible endpoint, as the judge
+* **Edge:** A test the sample has no evidence for is reported `NOT TESTED` and left out of the grade instead of being guessed, and no grade is issued when fewer than 13 of 18 tests found evidence. Each failed test comes with why it likely happens, which layer to change, and how to check the fix. An offline `check-code` pattern check for five fault shapes in Python and TypeScript needs no model or network, and it misses many real cases.
+
 ***
 
 ## Observability & LLMOps
 
-### [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,954 | 🐛 1,250 | 🌐 TypeScript | 📅 2026-11-28
+### [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,983 | 🐛 1,258 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `MIT` (core) · 🟢 stable
 
@@ -1496,7 +1524,7 @@ Open-source LLM engineering platform — tracing, evals, prompt management, and 
 * **Replaces:** LangSmith
 * **Edge:** MIT-licensed core that you can genuinely self-host. Framework-agnostic via OpenTelemetry. Nested traces make multi-agent debugging tractable, and prompt versioning decouples prompt changes from deploys.
 
-### [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,471 | 🐛 1,314 | 🌐 Python | 📅 2026-11-28
+### [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,482 | 🐛 1,317 | 🌐 Python | 📅 2026-11-29
 
 `Python + TypeScript` · `Elastic-2.0` · 🟢 stable
 
@@ -1504,7 +1532,7 @@ AI observability and evaluation, built on OpenTelemetry and OpenInference.
 
 * **Edge:** Runs in a notebook for local debugging or as a server for production. Strong embedding-drift and retrieval-quality visualizations.
 
-### [OpenLLMetry](https://github.com/traceloop/openllmetry) ⭐ 7,558 | 🐛 887 | 🌐 Python | 📅 2026-11-26
+### [OpenLLMetry](https://github.com/traceloop/openllmetry) ⭐ 7,560 | 🐛 887 | 🌐 Python | 📅 2026-11-26
 
 `Python + TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -1520,7 +1548,7 @@ Monitors background Claude Code and Codex jobs as RUNNING, DONE, FAILED, or STAL
 
 * **Edge:** Separates transport failures from credential failures before workers start by probing without credentials in the child process, then runs the optional auth probe only after reachability succeeds.
 
-### [Helicone](https://github.com/Helicone/helicone) ⭐ 6,294 | 🐛 196 | 🌐 TypeScript | 📅 2026-11-26
+### [Helicone](https://github.com/Helicone/helicone) ⭐ 6,297 | 🐛 197 | 🌐 TypeScript | 📅 2026-11-26
 
 `TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -1536,7 +1564,7 @@ Dependency-free browser calculator for estimating AI model API costs from reques
 
 * **Edge:** Runs locally without API keys, accounts, cookies, analytics, or server-side processing. The tested formula separates cached from uncached input and keeps provider-specific pricing assumptions visible so estimates can be reviewed before a real bill is incurred.
 
-### [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,247 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01
+### [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,251 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01
 
 `TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -1544,7 +1572,7 @@ Records a coding agent's exchange with its model provider and replays the run of
 
 * **Edge:** The other tools here tell you what happened; this one runs it again. Replay serves the recorded turns with no provider contacted and nothing spent, and `--from N --model M` replays a prefix then continues on a different model, so the model is the only variable. Captures at the HTTP boundary rather than through instrumentation — aider, OpenHands and goose from the sections above are covered, along with Claude Code and the Vercel AI SDK. The trace format is specified separately under CC BY 4.0, so a recording outlives the CLI.
 
-### [Caprock](https://github.com/dspv/caprock) ⭐ 54 | 🐛 4 | 🌐 Go | 📅 2026-11-28
+### [Caprock](https://github.com/dspv/caprock) ⭐ 57 | 🐛 4 | 🌐 Go | 📅 2026-11-29
 
 `Go + TypeScript` · `Apache-2.0` · Desktop app + CLI · 🟡 active
 
@@ -1552,11 +1580,19 @@ Local dashboard for the coding agents you run (Claude Code, Codex, Gemini CLI, O
 
 * **Edge:** Reads the agents' own session files on your machine instead of proxying their API traffic, so it needs no base-URL change, account or telemetry and also covers subscription plans. Keeps a per-repository record of the decisions agents made, which the next agent can query through a read-only MCP server (`caprock mcp`), and flags a session repeating the same tool call.
 
+### [TokenDefrag](https://github.com/yuseferi/token-defrag) ⭐ 9 | 🐛 0 | 🌐 Go | 📅 2026-11-29
+
+`Go` · `MIT` · CLI · 🟠 experimental
+
+Estimates how much Claude Code and OpenCode could save by sending less conversation history.
+
+* **Edge:** Replays local session history offline and prices cached reads and writes separately. Shadow mode estimates savings on live traffic without modifying model requests or reducing the actual bill.
+
 ***
 
 ## Speech, Vision & Multimodal
 
-### [Whisper](https://github.com/openai/whisper) ⭐ 113,653 | 🐛 190 | 🌐 Python | 📅 2026-08-31 / [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,094 | 🐛 32 | 🌐 Python | 📅 2026-11-25 / [whisper.cpp](https://github.com/ggml-org/whisper.cpp) ⭐ 55,613 | 🐛 370 | 🌐 C++ | 📅 2026-11-26
+### [Whisper](https://github.com/openai/whisper) ⭐ 113,751 | 🐛 190 | 🌐 Python | 📅 2026-08-31 / [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,117 | 🐛 32 | 🌐 Python | 📅 2026-11-25 / [whisper.cpp](https://github.com/ggml-org/whisper.cpp) ⭐ 55,667 | 🐛 371 | 🌐 C++ | 📅 2026-11-26
 
 `MIT` · 🟢 stable
 
@@ -1565,7 +1601,7 @@ Speech-to-text: the original model, the CTranslate2 port (substantially faster),
 * **Replaces:** Google Speech-to-Text, AssemblyAI
 * **Edge:** State-of-the-art multilingual ASR for free, on your own hardware. `whisper.cpp` runs real-time transcription on a laptop CPU.
 
-### [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,143 | 🐛 228 | 🌐 Python | 📅 2026-11-21
+### [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,225 | 🐛 232 | 🌐 Python | 📅 2026-11-21
 
 `Python` · `BSD-2-Clause` · 🟢 stable
 
@@ -1582,7 +1618,7 @@ Local MCP server and CLI that transcribes audio and video files on your own comp
 * **Replaces:** cloud speech-to-text APIs (AssemblyAI, Google Speech-to-Text) for agent transcription tasks
 * **Edge:** Runs from `npx` on the CPU with no API key, account or upload, and one multilingual model covers 25 European languages with automatic language detection. **Known weakness:** the first run downloads a model of about 670 MB, and its `search_dictations` tool only returns data when the closed-source Yap desktop app is installed.
 
-### [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,441 | 🐛 228 | 🌐 JavaScript | 📅 2025-08-06 / [Piper](https://github.com/OHF-Voice/piper1-gpl) ⭐ 6,440 | 🐛 71 | 🌐 C++ | 📅 2026-11-28
+### [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,466 | 🐛 229 | 🌐 JavaScript | 📅 2025-08-06 / [Piper](https://github.com/OHF-Voice/piper1-gpl) ⭐ 6,461 | 🐛 74 | 🌐 C++ | 📅 2026-11-28
 
 `Apache-2.0` / `GPL-3.0` · 🟢 stable
 
@@ -1591,7 +1627,7 @@ Text-to-speech. Kokoro is a tiny (\~82M parameter) model with quality far above 
 * **Replaces:** ElevenLabs
 * **Edge:** Real-time TTS on CPU. Kokoro's small footprint makes it viable to bundle inside an app.
 
-### [Pipecat](https://github.com/pipecat-ai/pipecat) ⭐ 17,497 | 🐛 583 | 🌐 Python | 📅 2026-11-28
+### [Pipecat](https://github.com/pipecat-ai/pipecat) ⭐ 17,515 | 🐛 591 | 🌐 Python | 📅 2026-11-29
 
 `Python` · Library · 🟢 stable
 
@@ -1600,7 +1636,7 @@ Framework for real-time voice and multimodal conversational agents.
 * **Replaces:** Vapi, Retell
 * **Edge:** pluggable STT/TTS/LLM stages over WebRTC, plus speech-to-speech model support, so you can assemble a voice agent from open parts instead of renting a platform. **Known weakness:** maintainers' own issue tracker documents pipeline freezes, zombie function-call handlers after timeout, and multi-second latency in production. The linear pipeline model also fits multi-party conversation badly. Expect real engineering effort.
 
-### [LiveKit Agents](https://github.com/livekit/agents) ⭐ 15,396 | 🐛 1,041 | 🌐 Python | 📅 2026-11-28
+### [LiveKit Agents](https://github.com/livekit/agents) ⭐ 15,407 | 🐛 1,045 | 🌐 Python | 📅 2026-11-29
 
 `Python + Node` · `Apache-2.0` · Framework · 🟢 stable
 
@@ -1609,7 +1645,7 @@ Realtime agent framework built on LiveKit's WebRTC infrastructure.
 * **Replaces:** Vapi, Retell
 * **Edge:** the room/participant model handles multi-party and interruption natively, where a linear pipeline has to fake it. If your voice agent needs more than one human in the call, start here rather than with a pipeline framework.
 
-### [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,043 | 🐛 5,662 | 🌐 Python | 📅 2026-11-28
+### [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,224 | 🐛 5,670 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `GPL-3.0` · 🟢 stable
 
@@ -1618,7 +1654,7 @@ Node-based interface for diffusion models — image, video, and audio generation
 * **Replaces:** Midjourney, DALL·E
 * **Edge:** The graph *is* the program — every step is inspectable and reproducible, and workflows are shareable as JSON. Supports essentially every open image/video model within days of release.
 
-### [Breatic](https://github.com/orime-org/breatic) ⭐ 18 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-28
+### [Breatic](https://github.com/orime-org/breatic) ⭐ 18 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `AGPL-3.0-only` · Web application / self-hostable · 🟡 active
 
@@ -1628,7 +1664,7 @@ Collaborative creation workspace with shared documents, AI media canvases, and p
 * **Backends:** Configured AI model providers; Cloudflare R2 storage is required by the documented setup.
 * **Edge:** Document and canvas Spaces share project context, with Yjs/Hocuspocus collaborative state and explicit review before agent-proposed document changes are applied. This is an application implementation to inspect and deploy internally, not a model, coding agent, or promise to solve every concurrent-edit edge case.
 
-### [Surya](https://github.com/datalab-to/surya) ⭐ 21,628 | 🐛 2 | 🌐 Python | 📅 2026-11-13
+### [Surya](https://github.com/datalab-to/surya) ⭐ 21,634 | 🐛 2 | 🌐 Python | 📅 2026-11-13
 
 `Python` · `GPL-3.0` (commercial exceptions) · 🟡 active
 
@@ -1640,7 +1676,7 @@ Document OCR, layout analysis, and reading-order detection in 90+ languages.
 
 ## Low-Code / Visual Builders
 
-### [n8n](https://github.com/n8n-io/n8n) ⭐ 212,378 | 🐛 1,312 | 🌐 TypeScript | 📅 2026-11-28
+### [n8n](https://github.com/n8n-io/n8n) ⭐ 212,481 | 🐛 1,316 | 🌐 TypeScript | 📅 2026-11-29
 
 `TypeScript` · `Sustainable Use License` (fair-code, source-available) · 🟢 stable
 
@@ -1657,7 +1693,7 @@ Drag-and-drop builder for LLM flows and agents.
 
 * **Edge:** Fastest way to prototype a RAG chatbot visually and expose it as an API or embeddable widget.
 
-### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 157,003 | 🐛 1,383 | 🌐 Python | 📅 2026-11-28
+### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 157,017 | 🐛 1,387 | 🌐 Python | 📅 2026-11-29
 
 `Python` · `MIT` · 🟢 stable
 
@@ -1669,29 +1705,29 @@ Visual framework for building multi-agent and RAG applications.
 
 ## Open-Source Alternatives Cheat Sheet
 
-| You're paying for                   | Use instead                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GitHub Copilot                      | [Continue](https://github.com/continuedev/continue) ⭐ 36,587 \| 🐛 858 \| 🌐 TypeScript \| 📅 2026-11-28, [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,947 \| 🐛 350 \| 🌐 Rust \| 📅 2026-06-30, [aider](https://github.com/Aider-AI/aider) ⭐ 50,289 \| 🐛 1,999 \| 🌐 Python \| 📅 2026-05-22                                                                                                                                                                                                                         |
-| Cursor / Windsurf                   | [Cline](https://github.com/cline/cline) ⭐ 71,970 \| 🐛 1,824 \| 🌐 TypeScript \| 📅 2026-11-28, [OpenCode](https://github.com/sst/opencode) ⭐ 229,797 \| 🐛 4,105 \| 🌐 TypeScript \| 📅 2026-11-28, [Continue](https://github.com/continuedev/continue) ⭐ 36,587 \| 🐛 858 \| 🌐 TypeScript \| 📅 2026-11-28, [BitFun](https://github.com/GCWing/BitFun) ⭐ 4,622 \| 🐛 129 \| 🌐 Rust \| 📅 2026-11-28, [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) ⭐ 3,599 \| 🐛 249 \| 🌐 TypeScript \| 📅 2026-11-28 |
-| Devin                               | [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,503 \| 🐛 1,255 \| 🌐 TypeScript \| 📅 2026-11-28, [Goose](https://github.com/block/goose) ⭐ 57,099 \| 🐛 556 \| 🌐 Rust \| 📅 2026-11-27, [SWE-agent](https://github.com/SWE-agent/SWE-agent) ⭐ 20,887 \| 🐛 186 \| 🌐 Python \| 📅 2026-11-23, [LoopTroop](https://github.com/looptroop-ai/LoopTroop) ⭐ 182 \| 🐛 7 \| 🌐 TypeScript \| 📅 2026-11-28, [5dive](https://github.com/5dive-ai/5dive) ⭐ 137 \| 🐛 3 \| 🌐 Shell \| 📅 2026-11-28                |
-| CodeRabbit / Copilot code review    | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) ⭐ 9 \| 🐛 12 \| 🌐 TypeScript \| 📅 2026-11-27                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Claude Design / Figma Make          | [Open Design](https://github.com/nexu-io/open-design) ⭐ 110,014 \| 🐛 1,497 \| 🌐 TypeScript \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                                                                                                             |
-| ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,374 \| 🐛 9,449 \| 🌐 TypeScript \| 📅 2026-11-28, [Hermes Agent](https://github.com/NousResearch/hermes-agent) ⭐ 266,753 \| 🐛 54,807 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                                                                                                               |
-| Bolt.new / v0 / Lovable             | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,147 \| 🐛 2 \| 🌐 TypeScript \| 📅 2026-11-21, [OpenUI](https://github.com/wandb/openui) ⭐ 22,772 \| 🐛 90 \| 🌐 TypeScript \| 📅 2026-11-05, [Dyad](https://github.com/dyad-sh/dyad) ⭐ 22,473 \| 🐛 379 \| 🌐 TypeScript \| 📅 2026-11-24                                                                                                                                                                                                                   |
-| ChatGPT Plus / Claude Pro           | [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,737 \| 🐛 252 \| 🌐 Svelte \| 📅 2026-11-27, [LibreChat](https://github.com/danny-avila/LibreChat) ⭐ 47,625 \| 🐛 1,104 \| 🌐 TypeScript \| 📅 2026-11-28, [Jan](https://github.com/menloresearch/jan) ⭐ 46,261 \| 🐛 589 \| 🌐 Rust \| 📅 2026-11-23                                                                                                                                                                                                        |
-| OpenAI API (inference)              | [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,770 \| 🐛 11,283 \| 🌐 Python \| 📅 2026-11-28, [Ollama](https://github.com/ollama/ollama) ⭐ 188,406 \| 🐛 4,828 \| 🌐 Go \| 📅 2026-11-28, [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,600 \| 🐛 231 \| 🌐 Go \| 📅 2026-11-28, [SGLang](https://github.com/sgl-project/sglang) ⭐ 39,164 \| 🐛 7,513 \| 🌐 Python \| 📅 2026-11-28                                                                                                                               |
-| OpenAI Assistants API               | [Letta](https://github.com/letta-ai/letta) ⭐ 25,575 \| 🐛 1 \| 📅 2026-10-18, [Dify](https://github.com/langgenius/dify) ⭐ 162,055 \| 🐛 1,334 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                                              |
-| Pinecone                            | [Qdrant](https://github.com/qdrant/qdrant) ⭐ 35,750 \| 🐛 891 \| 🌐 Rust \| 📅 2026-11-28, [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,855 \| 🐛 25 \| 🌐 C \| 📅 2026-11-27, [Chroma](https://github.com/chroma-core/chroma) ⭐ 29,802 \| 🐛 1,003 \| 🌐 Rust \| 📅 2026-11-28, [MongrelDB](https://github.com/visorcraft/MongrelDB) ⭐ 9 \| 🐛 0 \| 🌐 Rust \| 📅 2026-11-25                                                                                                                                    |
-| LangSmith                           | [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,954 \| 🐛 1,250 \| 🌐 TypeScript \| 📅 2026-11-28, [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,471 \| 🐛 1,314 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                |
-| OpenRouter                          | [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,082 \| 🐛 5,616 \| 🌐 Python \| 📅 2026-11-28 proxy                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ElevenLabs                          | [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,441 \| 🐛 228 \| 🌐 JavaScript \| 📅 2025-08-06, [Piper](https://github.com/OHF-Voice/piper1-gpl) ⭐ 6,440 \| 🐛 71 \| 🌐 C++ \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                            |
-| AssemblyAI / Deepgram               | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,094 \| 🐛 32 \| 🌐 Python \| 📅 2026-11-25, [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,143 \| 🐛 228 \| 🌐 Python \| 📅 2026-11-21                                                                                                                                                                                                                                                                                                              |
-| Midjourney / DALL·E                 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,043 \| 🐛 5,662 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Zapier / Make                       | [n8n](https://github.com/n8n-io/n8n) ⭐ 212,378 \| 🐛 1,312 \| 🌐 TypeScript \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| Vapi / Retell                       | [LiveKit Agents](https://github.com/livekit/agents) ⭐ 15,396 \| 🐛 1,041 \| 🌐 Python \| 📅 2026-11-28, [Pipecat](https://github.com/pipecat-ai/pipecat) ⭐ 17,497 \| 🐛 583 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                 |
-| Cohere Embed / Rerank               | [FlagEmbedding / BGE](https://github.com/FlagOpen/FlagEmbedding) ⭐ 12,366 \| 🐛 943 \| 🌐 Python \| 📅 2026-10-27                                                                                                                                                                                                                                                                                                                                                                                                         |
-| Browserbase / Stagehand             | [browser-use](https://github.com/browser-use/browser-use) ⭐ 122,277 \| 🐛 600 \| 🌐 Python \| 📅 2026-11-28, [Jet Browser](https://github.com/masakaai/jet-browser) ⭐ 2 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-10-12, [Skyvern](https://github.com/Skyvern-AI/skyvern) ⭐ 23,558 \| 🐛 321 \| 🌐 Python \| 📅 2026-11-28                                                                                                                                                                                                      |
-| OpenAI GPTs platform                | [Dify](https://github.com/langgenius/dify) ⭐ 162,055 \| 🐛 1,334 \| 🌐 Python \| 📅 2026-11-28, [Flowise](https://github.com/FlowiseAI/Flowise) ⚠️ Archived                                                                                                                                                                                                                                                                                                                                                               |
+| You're paying for                   | Use instead                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| GitHub Copilot                      | [Continue](https://github.com/continuedev/continue) ⭐ 36,592 \| 🐛 857 \| 🌐 TypeScript \| 📅 2026-11-28, [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,947 \| 🐛 350 \| 🌐 Rust \| 📅 2026-06-30, [aider](https://github.com/Aider-AI/aider) ⭐ 50,312 \| 🐛 1,999 \| 🌐 Python \| 📅 2026-05-22                                                                                                                                                                                                                        |
+| Cursor / Windsurf                   | [Cline](https://github.com/cline/cline) ⭐ 71,989 \| 🐛 1,833 \| 🌐 TypeScript \| 📅 2026-11-28, [OpenCode](https://github.com/sst/opencode) ⭐ 230,005 \| 🐛 4,129 \| 🌐 TypeScript \| 📅 2026-11-29, [Continue](https://github.com/continuedev/continue) ⭐ 36,592 \| 🐛 857 \| 🌐 TypeScript \| 📅 2026-11-28, [BitFun](https://github.com/GCWing/BitFun) ⭐ 4,638 \| 🐛 130 \| 🌐 Rust \| 📅 2026-11-29, [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) ⭐ 3,603 \| 🐛 44 \| 🌐 TypeScript \| 📅 2026-11-29 |
+| Devin                               | [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,561 \| 🐛 1,264 \| 🌐 TypeScript \| 📅 2026-11-29, [Goose](https://github.com/block/goose) ⭐ 57,139 \| 🐛 566 \| 🌐 Rust \| 📅 2026-11-27, [SWE-agent](https://github.com/SWE-agent/SWE-agent) ⭐ 20,891 \| 🐛 186 \| 🌐 Python \| 📅 2026-11-23, [LoopTroop](https://github.com/looptroop-ai/LoopTroop) ⭐ 182 \| 🐛 7 \| 🌐 TypeScript \| 📅 2026-11-29, [5dive](https://github.com/5dive-ai/5dive) ⭐ 137 \| 🐛 4 \| 🌐 Shell \| 📅 2026-11-29               |
+| CodeRabbit / Copilot code review    | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) ⭐ 10 \| 🐛 12 \| 🌐 TypeScript \| 📅 2026-11-27                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Claude Design / Figma Make          | [Open Design](https://github.com/nexu-io/open-design) ⭐ 110,204 \| 🐛 1,491 \| 🌐 TypeScript \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,441 \| 🐛 9,515 \| 🌐 TypeScript \| 📅 2026-11-29, [Hermes Agent](https://github.com/NousResearch/hermes-agent) ⭐ 267,007 \| 🐛 54,599 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                                                                                                              |
+| Bolt.new / v0 / Lovable             | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,155 \| 🐛 2 \| 🌐 TypeScript \| 📅 2026-11-21, [OpenUI](https://github.com/wandb/openui) ⭐ 22,772 \| 🐛 90 \| 🌐 TypeScript \| 📅 2026-11-05, [Dyad](https://github.com/dyad-sh/dyad) ⭐ 22,486 \| 🐛 379 \| 🌐 TypeScript \| 📅 2026-11-29                                                                                                                                                                                                                  |
+| ChatGPT Plus / Claude Pro           | [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,818 \| 🐛 384 \| 🌐 Svelte \| 📅 2026-11-27, [LibreChat](https://github.com/danny-avila/LibreChat) ⭐ 47,649 \| 🐛 1,098 \| 🌐 TypeScript \| 📅 2026-11-29, [Jan](https://github.com/menloresearch/jan) ⭐ 46,285 \| 🐛 589 \| 🌐 Rust \| 📅 2026-11-23, [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) ⭐ 180 \| 🐛 21 \| 🌐 TypeScript \| 📅 2026-11-29                                                                                          |
+| OpenAI API (inference)              | [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,830 \| 🐛 11,393 \| 🌐 Python \| 📅 2026-11-29, [Ollama](https://github.com/ollama/ollama) ⭐ 188,527 \| 🐛 4,849 \| 🌐 Go \| 📅 2026-11-29, [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,614 \| 🐛 226 \| 🌐 Go \| 📅 2026-11-29, [SGLang](https://github.com/sgl-project/sglang) ⭐ 39,184 \| 🐛 7,551 \| 🌐 Python \| 📅 2026-11-29                                                                                                                              |
+| OpenAI Assistants API               | [Letta](https://github.com/letta-ai/letta) ⭐ 25,587 \| 🐛 1 \| 📅 2026-10-18, [Dify](https://github.com/langgenius/dify) ⭐ 162,118 \| 🐛 1,337 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                                                             |
+| Pinecone                            | [Qdrant](https://github.com/qdrant/qdrant) ⭐ 35,764 \| 🐛 894 \| 🌐 Rust \| 📅 2026-11-29, [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,866 \| 🐛 22 \| 🌐 C \| 📅 2026-11-29, [Chroma](https://github.com/chroma-core/chroma) ⭐ 29,805 \| 🐛 1,004 \| 🌐 Rust \| 📅 2026-11-28, [MongrelDB](https://github.com/visorcraft/MongrelDB) ⭐ 9 \| 🐛 0 \| 🌐 Rust \| 📅 2026-11-29                                                                                                                                   |
+| LangSmith                           | [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,983 \| 🐛 1,258 \| 🌐 TypeScript \| 📅 2026-11-29, [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,482 \| 🐛 1,317 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                               |
+| OpenRouter                          | [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,127 \| 🐛 5,632 \| 🌐 Python \| 📅 2026-11-29 proxy                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ElevenLabs                          | [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,466 \| 🐛 229 \| 🌐 JavaScript \| 📅 2025-08-06, [Piper](https://github.com/OHF-Voice/piper1-gpl) ⭐ 6,461 \| 🐛 74 \| 🌐 C++ \| 📅 2026-11-28                                                                                                                                                                                                                                                                                                                           |
+| AssemblyAI / Deepgram               | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,117 \| 🐛 32 \| 🌐 Python \| 📅 2026-11-25, [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,225 \| 🐛 232 \| 🌐 Python \| 📅 2026-11-21                                                                                                                                                                                                                                                                                                             |
+| Midjourney / DALL·E                 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,224 \| 🐛 5,670 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Zapier / Make                       | [n8n](https://github.com/n8n-io/n8n) ⭐ 212,481 \| 🐛 1,316 \| 🌐 TypeScript \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Vapi / Retell                       | [LiveKit Agents](https://github.com/livekit/agents) ⭐ 15,407 \| 🐛 1,045 \| 🌐 Python \| 📅 2026-11-29, [Pipecat](https://github.com/pipecat-ai/pipecat) ⭐ 17,515 \| 🐛 591 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                                                                                                                                |
+| Cohere Embed / Rerank               | [FlagEmbedding / BGE](https://github.com/FlagOpen/FlagEmbedding) ⭐ 12,369 \| 🐛 946 \| 🌐 Python \| 📅 2026-10-27                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Browserbase / Stagehand             | [browser-use](https://github.com/browser-use/browser-use) ⭐ 122,348 \| 🐛 598 \| 🌐 Python \| 📅 2026-11-28, [Jet Browser](https://github.com/masakaai/jet-browser) ⭐ 2 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-10-12, [Skyvern](https://github.com/Skyvern-AI/skyvern) ⭐ 23,563 \| 🐛 322 \| 🌐 Python \| 📅 2026-11-29                                                                                                                                                                                                     |
+| OpenAI GPTs platform                | [Dify](https://github.com/langgenius/dify) ⭐ 162,118 \| 🐛 1,337 \| 🌐 Python \| 📅 2026-11-29, [Flowise](https://github.com/FlowiseAI/Flowise) ⚠️ Archived                                                                                                                                                                                                                                                                                                                                                              |
 
 ***
 
@@ -1761,4 +1797,4 @@ To the extent possible under law, contributors have waived all copyright and rel
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
